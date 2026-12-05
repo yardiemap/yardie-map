@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:29:33+09:00",
+ "generatedAt": "2026-12-05T12:33:25+09:00",
  "today": "2026-12-05",
  "events": [
   {
@@ -2077,6 +2077,29 @@
   },
   {
    "id": "ev82",
+   "title": null,
+   "date": "2026-12-27",
+   "weekday": "日",
+   "startTime": "10:30",
+   "price": null,
+   "priceCorrected": false,
+   "genre": "レゲエ含む",
+   "genreKey": "includes",
+   "venue": "OMGスケートパーク",
+   "area": null,
+   "address": null,
+   "artists": "kodymatic",
+   "postCount": 1,
+   "outOfPrefecture": false,
+   "sources": [
+    {
+     "username": "ossan_skaters",
+     "url": "https://www.instagram.com/p/DgfA4vZEjtW/"
+    }
+   ]
+  },
+  {
+   "id": "ev83",
    "title": "SWEET SWEET WEDNESDAY",
    "date": "2026-12-30",
    "weekday": "水",
@@ -2094,7 +2117,7 @@
    "sources": []
   },
   {
-   "id": "ev83",
+   "id": "ev84",
    "title": "Humming Bird",
    "date": "2027-04-17",
    "weekday": "土",
@@ -2553,7 +2576,7 @@
    "pastCount": 2,
    "upcoming": [
     "ev68",
-    "ev82"
+    "ev83"
    ],
    "upcomingCount": 2
   },
@@ -2762,7 +2785,7 @@
    "pastCount": 1,
    "upcoming": [
     "ev75",
-    "ev82"
+    "ev83"
    ],
    "upcomingCount": 2
   },
@@ -3181,7 +3204,7 @@
    "bio": null,
    "pastCount": 1,
    "upcoming": [
-    "ev82"
+    "ev83"
    ],
    "upcomingCount": 1
   },
@@ -3718,7 +3741,7 @@
    "bio": null,
    "pastCount": 0,
    "upcoming": [
-    "ev82"
+    "ev83"
    ],
    "upcomingCount": 1
   },
@@ -4387,7 +4410,8 @@
    "bio": "DO NOT EAT Soundsystem from 静岡\n袋井市生まれのレゲエサウンド\nSelector,MC担当\na.k.a Artmatic デザインもやります。\nアパレルWeb Shop \n@dap_mate\nオープンしました！",
    "pastCount": 0,
    "upcoming": [
-    "ev71"
+    "ev71",
+    "ev82"
    ],
    "upcomingCount": 1
   },
